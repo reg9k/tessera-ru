@@ -1,0 +1,7 @@
+# Артефакты и локальные файлы окружения
+__pycache__/
+*.pyc
+.attach_pid*
+work/keystore/
+work/tessera-linux/local.properties
+work/tessera-linux/keystore.properties
