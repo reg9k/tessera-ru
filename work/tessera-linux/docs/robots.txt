@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daryandev.me/tessera-linux/sitemap.xml
