@@ -3,7 +3,8 @@
 Проект для перевода [Tessera](https://github.com/daryan044/tessera-linux) на русский язык:
 интерфейс приложения, описание в магазинах, README и документация.
 
-**Статус:** каркас проекта создан, перевод ещё не начат.
+**Статус:** глоссарий утверждён и пополняется; переведены `README.md` и метаданные F-Droid
+(`ru-RU`). Интерфейс приложения — следующий этап.
 
 ## Что такое Tessera
 
@@ -62,15 +63,25 @@ Daryan Kamaran Karim, лицензия GPL-3.0-or-later, Android 7+.
 - issue #34 «Apps are starting with the wrong locale» (открыт) касается локали Linux-приложений
   внутри контейнера (`GuestLocale.kt`), а не перевода самого приложения.
 
+## Готовые переводы
+
+- `translation/ru/README.ru.md` — перевод `upstream/tessera-linux/README.md`;
+- `translation/ru/fastlane/metadata/android/ru-RU/title.txt` — название;
+- `translation/ru/fastlane/metadata/android/ru-RU/short_description.txt` — краткое описание;
+- `translation/ru/fastlane/metadata/android/ru-RU/full_description.txt` — полное описание;
+- `translation/ru/fastlane/metadata/android/ru-RU/changelogs/20.txt`, `19.txt`, `18.txt` —
+  списки изменений трёх последних версий (0.9.0, 0.8.0, 0.7.0).
+
 ## План работы
 
-1. Утвердить глоссарий (`glossary.md`) и стиль перевода.
-2. Перевести `README.md` → `translation/ru/README.ru.md`.
-3. Подготовить метаданные для F-Droid/fastlane: `translation/ru/fastlane/metadata/android/ru-RU/`.
-4. Обсудить с автором формат локализации интерфейса (ресурсы Android или подход из PR #72)
+1. [x] Утвердить глоссарий (`glossary.md`) и стиль перевода.
+2. [x] Перевести `README.md` → `translation/ru/README.ru.md`.
+3. [x] Подготовить метаданные для F-Droid/fastlane: `translation/ru/fastlane/metadata/android/ru-RU/`
+   (свежие changelog — 0.9.0, 0.8.0, 0.7.0).
+4. [ ] Обсудить с автором формат локализации интерфейса (ресурсы Android или подход из PR #72)
    и подготовить строки для `ru`.
-5. При необходимости перевести документацию (`docs/`).
-6. Проверить сборку и прислать изменения в upstream отдельным PR.
+5. [ ] При необходимости перевести документацию (`docs/`).
+6. [ ] Прислать изменения в upstream отдельным PR.
 
 ## Правила
 

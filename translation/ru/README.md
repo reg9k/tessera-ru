@@ -1,11 +1,11 @@
 # Русские переводы Tessera
 
-Сюда складываются готовые переводы и заготовки. Пока ничего не переведено.
-
-Планируемая структура:
+Готовые переводы и заготовки для Tessera 0.9.0. Термины — в `../../glossary.md`, правила и
+статус — в `../../README.md`.
 
 ```text
 translation/ru/
+├── README.md                          # этот индекс
 ├── README.ru.md                       # перевод upstream/README.md
 └── fastlane/
     └── metadata/
@@ -15,8 +15,10 @@ translation/ru/
                 ├── short_description.txt
                 ├── full_description.txt
                 └── changelogs/
-                    └── *.txt
+                    ├── 20.txt             # 0.9.0
+                    ├── 19.txt             # 0.8.0
+                    └── 18.txt             # 0.7.0
 ```
 
-Правила и порядок работы — в `../../AGENTS.md` и `../../README.md`.
-Термины — в `../../glossary.md`.
+Переведены README и метаданные F-Droid (последние три версии changelog). Интерфейс приложения
+пока не локализован: строки в основном зашиты в Kotlin/Compose.
