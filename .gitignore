@@ -5,3 +5,6 @@ __pycache__/
 work/keystore/
 work/tessera-linux/local.properties
 work/tessera-linux/keystore.properties
+
+# Готовые сборки прикрепляются к GitHub Releases
+*.apk
