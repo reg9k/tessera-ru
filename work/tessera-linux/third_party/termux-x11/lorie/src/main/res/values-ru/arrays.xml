@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Тачпад</item>
+        <item>Сенсорная мышь</item>
+        <item>Прямое касание</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Никогда (не выключать экран)</item>
+        <item>1 минута</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>20 минут</item>
+        <item>1 час</item>
+        <item>Система</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Нет</item>
+        <item>По часовой стрелке</item>
+        <item>Против часовой стрелки</item>
+        <item>Вверх ногами</item>
+        <item>Автоматически (для тачпада)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Нативное</item>
+        <item>Масштабируемое</item>
+        <item>Точное</item>
+        <item>Своё</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Билинейная фильтрация</item>
+        <item>По ближайшему соседу</item>
+    </string-array>
+    <string-array name="forceOrientationEntries">
+        <item>Авто</item>
+        <item>Портретная</item>
+        <item>Альбомная</item>
+        <item>Перевёрнутая портретная</item>
+        <item>Перевёрнутая альбомная</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Сверху</item>
+        <item>Снизу</item>
+        <item>Слева</item>
+        <item>Справа</item>
+    </string-array>
+    <string-array name="userActionsEntries">
+        <item>Нет действия</item>
+        <item>Переключить экранную клавиатуру</item>
+        <item>Переключить панель дополнительных клавиш</item>
+        <item>Открыть настройки</item>
+        <item>Освободить захват указателя и клавиатуры</item>
+        <item>Переключить полноэкранный режим</item>
+        <item>Перезапустить приложение</item>
+        <item>Выход</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsEntries</item>
+        <item>Уменьшить громкость</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsEntries</item>
+        <item>Увеличить громкость</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsEntries</item>
+        <item>Передать медиакоманду</item>
+    </string-array>
+</resources>
